@@ -1,0 +1,2 @@
+import Reveal from './Reveal'
+export default function SectionHeading({eyebrow,title,copy,light=false}) { return <Reveal className={light?'light-text':''}><div className="section-heading"><span className="eyebrow">{eyebrow}</span><h2>{title}</h2>{copy&&<p>{copy}</p>}</div></Reveal> }
